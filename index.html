@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Театральная студия Просцениум | Богемная театральная студия</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;subset=cyrillic,cyrillic-ext&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#ffb3b5",
+              "tertiary": "#c8c8b0",
+              "on-tertiary-container": "#a9aa94",
+              "tertiary-fixed-dim": "#c8c8b0",
+              "on-tertiary": "#303221",
+              "surface-container-highest": "#353534",
+              "outline-variant": "#584141",
+              "on-error-container": "#ffdad6",
+              "surface-container-low": "#1c1b1b",
+              "tertiary-container": "#3d3f2d",
+              "secondary-fixed": "#f7e382",
+              "tertiary-fixed": "#e4e4cc",
+              "on-secondary-container": "#e5d173",
+              "surface-container-lowest": "#0e0e0e",
+              "surface-tint": "#ffb3b5",
+              "outline": "#a78a8a",
+              "background": "#131313",
+              "primary-container": "#800020",
+              "on-secondary": "#393000",
+              "surface-container-high": "#2a2a2a",
+              "on-tertiary-fixed": "#1b1d0e",
+              "primary": "#ffb3b5",
+              "secondary-fixed-dim": "#dac769",
+              "surface-container": "#201f1f",
+              "inverse-on-surface": "#313030",
+              "surface-dim": "#131313",
+              "on-primary-fixed": "#40000b",
+              "secondary-container": "#675900",
+              "surface-bright": "#393939",
+              "on-error": "#690005",
+              "primary-fixed": "#ffdada",
+              "on-tertiary-fixed-variant": "#474836",
+              "on-primary-fixed-variant": "#8e0f28",
+              "on-secondary-fixed-variant": "#524700",
+              "inverse-surface": "#e5e2e1",
+              "surface": "#131313",
+              "surface-variant": "#353534",
+              "inverse-primary": "#af2b3e",
+              "on-primary": "#680018",
+              "secondary": "#dac769",
+              "error": "#ffb4ab",
+              "on-primary-container": "#ff828a",
+              "on-surface": "#e5e2e1",
+              "error-container": "#93000a",
+              "on-secondary-fixed": "#211b00",
+              "on-surface-variant": "#e0bfbf",
+              "on-background": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Manrope", "sans-serif"],
+              "label": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24
+    }
+.tonal-shift-bg {
+    background: linear-gradient(to bottom, rgba(19, 19, 19, 0.9), rgba(19, 19, 19, 0.7))
+    }
+.velvet-gradient {
+    background: linear-gradient(135deg, rgba(255, 179, 181, 0.1) 0%, rgba(128, 0, 32, 1) 100%)
+    }
+.parchment-texture {
+    background-color: #1c1b1b;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCzwqba1mJHRfZ_nufqlnCMVSbJFAye9LhCwRIXftuXmuWg6o0divIuvrNQnJCNkMR9S8EPZU19OobTf8iXBASocE--JLyP-Ncs7j-ZmUF7XKOBEfCGEF_efknvtGIjPymKxDNnfjcXDj09t-P0XsEA1p4ZObbgiISYL1ImtzJEOS1djyZoFomV9A34F_XJe9UoGTxzUb1u47U5fRt_g_MrQsagIyNk5uUH85RlgC_iFDBbyyJ7zsTqlPWd2b3B__RggYLm5telikc)
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-950/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="text-2xl font-bold text-neutral-200 font-headline italic">Театральная студия Просцениум</div>
+<div class="hidden md:flex items-center gap-8 font-headline text-lg tracking-tight">
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:scale-105 transition-transform duration-300" href="#">Спектакли</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:scale-105 transition-transform duration-300" href="#">Кастинг</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:scale-105 transition-transform duration-300" href="#">Галерея</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:scale-105 transition-transform duration-300" href="#">Расписание</a>
+<a class="text-neutral-400 hover:text-neutral-200 transition-colors hover:scale-105 transition-transform duration-300" href="#">О студии</a>
+</div>
+<button class="bg-primary-container text-on-primary px-6 py-2 rounded-md hover:scale-105 transition-transform duration-300 font-headline">Забронировать</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 scale-110" data-alt="dramatic empty theater stage with deep red velvet curtains and a single spotlight hitting the dark wooden floorboards" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTZzrmDU2z7_UVpuQvb0Cce9e0lNbCs-HXkei6NQFmyb1smAPLQkd8fUfdPyaUzpzymwvCLNJoZUThS8bftTcHVgOOgfuai6wrqaUnFiFPNG_3UcmSpfSONBhpTyxIqInihKtD6nAlMPwX6ySoMAMcY4LcRTtKsHyep68X-Tj0179CRV2Li7B0MoyEVqvg6Zz0x8ECAXBa3P1yvrie5Hvp9MJTc00bip2uRKJLdt14oS0iLfBWyKhCc-u25hjUKVsDV5WtEC_GNAU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-4xl">
+<span class="font-label text-secondary tracking-[0.4em] uppercase text-xs mb-6 block">Осн. в 1892 • Лондон</span>
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-bold text-on-surface tracking-tighter mb-6 leading-tight italic">
+                    Театральная студия Просцениум
+                </h1>
+<p class="font-headline text-xl md:text-2xl text-on-surface-variant max-w-2xl mx-auto font-light leading-relaxed">
+                    Где тени говорят стихами, а каждое движение — это мазок кисти на холсте ночи. Пристанище для драматичных, смелых и божественных.
+                </p>
+<div class="mt-12 flex flex-col md:flex-row gap-6 justify-center">
+<button class="bg-primary-container text-on-primary px-10 py-4 rounded-md font-headline text-lg hover:scale-105 transition-all shadow-lg shadow-primary-container/20">Афиша</button>
+<button class="border border-outline/30 text-on-surface px-10 py-4 rounded-md font-headline text-lg hover:bg-on-surface/5 transition-all backdrop-blur-sm">Наша философия</button>
+</div>
+</div>
+</section>
+<!-- Performance Poster Section -->
+<section class="py-32 px-8 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative group"><div class="absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none rounded-lg"></div>
+<div class="absolute -inset-4 bg-primary-container/10 blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<img class="relative w-full aspect-[3/4] object-cover rounded-lg shadow-2xl border border-outline-variant/10 brightness-75 contrast-125 saturate-[0.8]" data-alt="moody high contrast black and white portrait of a dramatic theater actor in a classic 1940s suit under harsh stage lighting" src="https://lh3.googleusercontent.com/aida/ADBb0uhV4rSDyIXczuUJa_MpN3CkN4RBrLsf8Vd098GRvFvMVfRxeoesBA6A6tJuOtDc6iWbCwuCCTKR5wwCtEMj5Ddj4Nj0AERqhkMzIjgMHSkaTuB-IhEcxNjAirW2NN7253R3ztdgYVIXn5D759brsH6hLOWiKFKgTAjKXxKHM9C196P1FG8gbjJRSw8fyRcFWBRkzBI22U9tw94stvO9gTFNghuzFCMDGX0-E4h2Oma4lHbDwc0moH4-TRlZbgoWMWAx-RLJnQHU"/>
+<div class="absolute bottom-8 left-8 right-8 bg-background/90 backdrop-blur-md p-6 border border-outline-variant/20 rounded">
+<p class="text-secondary font-label text-xs tracking-widest uppercase mb-2">Премьера • 24 Окт</p>
+<h3 class="font-headline text-3xl font-bold">Трамвай «Желание»</h3>
+</div>
+</div>
+<div class="space-y-8">
+<h2 class="font-headline text-5xl md:text-6xl font-bold text-on-surface leading-tight">
+                        Станьте свидетелем обнажения души.
+                    </h2>
+<p class="text-on-surface-variant text-lg leading-relaxed font-light">
+                        Шедевр Теннесси Уильямса возвращается на сцену Просцениума. Ощутите столкновение грубого реализма и хрупкой фантазии в этой глубокой постановке режиссера Джулиана Торна.
+                    </p>
+<div class="grid grid-cols-2 gap-8 py-8 border-y border-outline-variant/10">
+<div>
+<span class="block text-secondary text-xs uppercase tracking-widest mb-1">Длительность</span>
+<span class="text-xl font-headline">2ч 45м (с антрактом)</span>
+</div>
+<div>
+<span class="block text-secondary text-xs uppercase tracking-widest mb-1">Место</span>
+<span class="text-xl font-headline">Театр «Свод»</span>
+</div>
+</div>
+<button class="velvet-gradient text-on-primary px-12 py-5 rounded-md font-headline text-xl inline-flex items-center gap-4 hover:scale-102 transition-transform">
+                        Купить билет
+                        <span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Casting Section -->
+<section class="py-32 px-8 relative overflow-hidden bg-surface">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-primary-container/5 -skew-x-12 translate-x-1/4"></div>
+<div class="max-w-7xl mx-auto relative z-10 flex flex-col md:flex-row gap-16 items-center">
+<div class="flex-1 space-y-8">
+<span class="text-primary font-label text-sm tracking-widest uppercase">Кастинг 2024</span>
+<h2 class="font-headline text-6xl font-bold italic">Станьте частью труппы</h2>
+<p class="text-on-surface-variant text-xl font-light max-w-xl">
+                        Мы не ищем просто актеров; мы ищем призраков, мечтателей и поэтов. Наша студия — это экспериментальная лаборатория, где стираются границы между реальностью и перформансом.
+                    </p>
+<div class="flex gap-4 items-center p-6 bg-surface-container-high rounded-xl border border-outline-variant/10 max-w-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+</div>
+<div>
+<h4 class="font-headline text-lg font-bold">Открыт осенний набор</h4>
+<p class="text-sm text-on-surface-variant">Дедлайн: 15 сентября</p>
+</div>
+</div>
+<button class="border-2 border-primary text-primary px-10 py-4 rounded-md font-headline text-lg hover:bg-primary/10 transition-colors uppercase tracking-widest">
+                        Подать заявку
+                    </button>
+</div>
+<div class="flex-1 grid grid-cols-2 gap-4">
+<img class="w-full h-64 object-cover rounded-lg mt-12" data-alt="close up of theater masks and makeup on a backstage vanity with warm incandescent light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOF7z9jZ7VydWHxv_fpBBom2ahD5a__yOnbijFbeMInNhWHV08q5AtxSd3VcNNfsgXvswJpWoz4TcogmE_gE6xUTXteKN3sua0HrNa1JnVH0FHLEMrawLiUv6LJxM63o7ohY5JqDKduKDtJPFSNlhRA9v-_r5dAKId9LP0cAIm6S-5z8A7LZ8QcRcVqiXLQU200c4nZjZOU-ybTzIUGSqRiyZfjT7Z8KEcbKFshoxGWBZRc6sG5OhRHBPvupR-_Oo6XsjQqNhqmaI"/>
+<img class="w-full h-80 object-cover rounded-lg shadow-xl" data-alt="dramatic profile of a person emoting on a theater stage with dark shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYpGxYHexrDzQE6IdXSON-fq8V3rfB0OWEDIWfb5lPvStR4-cGen7aFMIVD0sEH6ppZlprsyCE6WAMqF-QoQLvsN4nP5dGx1dI9dz24gLpP0RJnQE1SzfkU5NYKXj55Eq9LOo0WKLyuEdQ66DAbcUWsDG1QCn9QOqXQSojJvk6uKh3B2tB75oqtB9vN3qf_3BzhJpcHfaxkydyeGFqSX6YHlja7ZaUedWtixPCf5eMPz5R6AdZwZf6zChEDJQDJuCJhchWxJZWSUU"/>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-32 px-8 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-headline text-5xl font-bold mb-4">Театральный архив</h2>
+<p class="text-on-surface-variant text-lg font-light">Визуальная история наших самых ярких постановок. Запечатленная в мерцании свечей и глубине полуночи.</p>
+</div>
+<a class="text-secondary font-label border-b border-secondary/30 pb-1 hover:text-secondary-fixed transition-colors" href="#">Смотреть весь архив</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-lg"><div class="absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none rounded-lg"></div>
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 brightness-75 contrast-125 saturate-[0.8]" data-alt="wide shot of a classic opera house interior with gold detailing and red velvet seating in dim light" src="https://lh3.googleusercontent.com/aida/ADBb0uhV4rSDyIXczuUJa_MpN3CkN4RBrLsf8Vd098GRvFvMVfRxeoesBA6A6tJuOtDc6iWbCwuCCTKR5wwCtEMj5Ddj4Nj0AERqhkMzIjgMHSkaTuB-IhEcxNjAirW2NN7253R3ztdgYVIXn5D759brsH6hLOWiKFKgTAjKXxKHM9C196P1FG8gbjJRSw8fyRcFWBRkzBI22U9tw94stvO9gTFNghuzFCMDGX0-E4h2Oma4lHbDwc0moH4-TRlZbgoWMWAx-RLJnQHU"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white font-headline text-2xl italic">Большой зал, 2021</span>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-lg"><div class="absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none rounded-lg"></div>
+<img class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110 brightness-75 contrast-125 saturate-[0.8]" data-alt="close up of a single stage spotlight cutting through light fog in a dark theater" src="https://lh3.googleusercontent.com/aida/ADBb0uhV4rSDyIXczuUJa_MpN3CkN4RBrLsf8Vd098GRvFvMVfRxeoesBA6A6tJuOtDc6iWbCwuCCTKR5wwCtEMj5Ddj4Nj0AERqhkMzIjgMHSkaTuB-IhEcxNjAirW2NN7253R3ztdgYVIXn5D759brsH6hLOWiKFKgTAjKXxKHM9C196P1FG8gbjJRSw8fyRcFWBRkzBI22U9tw94stvO9gTFNghuzFCMDGX0-E4h2Oma4lHbDwc0moH4-TRlZbgoWMWAx-RLJnQHU"/>
+</div>
+<div class="relative group overflow-hidden rounded-lg"><div class="absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none rounded-lg"></div>
+<img class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110 brightness-75 contrast-125 saturate-[0.8]" data-alt="a blurred crowd of theater attendees in formal wear seen from behind in a lobby" src="https://lh3.googleusercontent.com/aida/ADBb0uhV4rSDyIXczuUJa_MpN3CkN4RBrLsf8Vd098GRvFvMVfRxeoesBA6A6tJuOtDc6iWbCwuCCTKR5wwCtEMj5Ddj4Nj0AERqhkMzIjgMHSkaTuB-IhEcxNjAirW2NN7253R3ztdgYVIXn5D759brsH6hLOWiKFKgTAjKXxKHM9C196P1FG8gbjJRSw8fyRcFWBRkzBI22U9tw94stvO9gTFNghuzFCMDGX0-E4h2Oma4lHbDwc0moH4-TRlZbgoWMWAx-RLJnQHU"/>
+</div>
+<div class="md:col-span-2 relative group overflow-hidden rounded-lg"><div class="absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none rounded-lg"></div>
+<img class="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110 brightness-75 contrast-125 saturate-[0.8]" data-alt="artistic shot of a stage set with hanging fabrics and dim moody blue and red lighting" src="https://lh3.googleusercontent.com/aida/ADBb0uhV4rSDyIXczuUJa_MpN3CkN4RBrLsf8Vd098GRvFvMVfRxeoesBA6A6tJuOtDc6iWbCwuCCTKR5wwCtEMj5Ddj4Nj0AERqhkMzIjgMHSkaTuB-IhEcxNjAirW2NN7253R3ztdgYVIXn5D759brsH6hLOWiKFKgTAjKXxKHM9C196P1FG8gbjJRSw8fyRcFWBRkzBI22U9tw94stvO9gTFNghuzFCMDGX0-E4h2Oma4lHbDwc0moH4-TRlZbgoWMWAx-RLJnQHU"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Schedule Section -->
+<section class="py-32 px-8 bg-surface">
+<div class="max-w-5xl mx-auto parchment-texture p-12 md:p-20 rounded-xl border border-outline-variant/5 shadow-2xl relative">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary-container/50 to-transparent"></div>
+<div class="text-center mb-16">
+<h2 class="font-headline text-5xl font-bold italic mb-4">Еженедельное расписание</h2>
+<p class="font-label text-on-surface-variant uppercase tracking-widest text-xs">Ритм нашей студии</p>
+</div>
+<div class="space-y-4">
+<div class="grid grid-cols-3 md:grid-cols-4 py-6 border-b border-outline-variant/10 items-center">
+<span class="font-headline text-xl font-bold text-secondary italic">Понедельник</span>
+<span class="text-on-surface-variant font-label text-sm md:col-span-2">Введение в актерское мастерство</span>
+<span class="text-right font-headline">18:00 — 21:00</span>
+</div>
+<div class="grid grid-cols-3 md:grid-cols-4 py-6 border-b border-outline-variant/10 items-center bg-primary-container/5 -mx-4 px-4 rounded">
+<span class="font-headline text-xl font-bold text-secondary italic">Вторник</span>
+<span class="text-on-surface-variant font-label text-sm md:col-span-2">Репетиция ансамбля («Трамвай»)</span>
+<span class="text-right font-headline">19:30 — 23:00</span>
+</div>
+<div class="grid grid-cols-3 md:grid-cols-4 py-6 border-b border-outline-variant/10 items-center">
+<span class="font-headline text-xl font-bold text-secondary italic">Среда</span>
+<span class="text-on-surface-variant font-label text-sm md:col-span-2">Мастер-класс по пластике и голосу</span>
+<span class="text-right font-headline">17:00 — 19:30</span>
+</div>
+<div class="grid grid-cols-3 md:grid-cols-4 py-6 border-b border-outline-variant/10 items-center">
+<span class="font-headline text-xl font-bold text-secondary italic">Четверг</span>
+<span class="text-on-surface-variant font-label text-sm md:col-span-2">Анализ текста и поэзия</span>
+<span class="text-right font-headline">18:30 — 20:30</span>
+</div>
+<div class="grid grid-cols-3 md:grid-cols-4 py-6 border-b border-outline-variant/10 items-center bg-secondary-container/10 -mx-4 px-4 rounded">
+<span class="font-headline text-xl font-bold text-secondary italic">Пятница</span>
+<span class="text-on-surface-variant font-label text-sm md:col-span-2">Открытое выступление</span>
+<span class="text-right font-headline text-primary font-bold">20:00 — Допоздна</span>
+</div>
+</div>
+<div class="mt-16 text-center italic text-on-surface-variant/60 font-headline text-lg">
+                    «Расписание — это лишь карта; само выступление — это территория».
+                </div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-950 w-full py-12 px-8">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="text-xl font-bold text-neutral-300 font-headline italic">Театральная студия Просцениум</div>
+<p class="font-sans text-xs uppercase tracking-widest text-neutral-500 text-center md:text-left">
+                    © 2024 Театральная студия Просцениум. Все права защищены. <br/>
+                    Курируется для богемных душ.
+                </p>
+</div>
+<div class="flex gap-8">
+<a class="font-sans text-xs uppercase tracking-widest text-neutral-500 hover:text-red-400 transition-colors opacity-80 hover:opacity-100" href="#">Политика конфиденциальности</a>
+<a class="font-sans text-xs uppercase tracking-widest text-neutral-500 hover:text-red-400 transition-colors opacity-80 hover:opacity-100" href="#">Условия использования</a>
+<a class="font-sans text-xs uppercase tracking-widest text-neutral-500 hover:text-red-400 transition-colors opacity-80 hover:opacity-100" href="#">Пресс-кит</a>
+<a class="font-sans text-xs uppercase tracking-widest text-neutral-500 hover:text-red-400 transition-colors opacity-80 hover:opacity-100" href="#">Контакты</a>
+</div>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full border border-outline-variant/20 flex items-center justify-center hover:bg-on-surface/5 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="share">share</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant/20 flex items-center justify-center hover:bg-on-surface/5 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="mail">mail</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>
